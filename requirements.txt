@@ -1,0 +1,15 @@
+# PDF Agent 依赖
+# 安装命令: pip install -r requirements.txt
+
+# PDF 读取
+pypdf>=3.0.0
+
+# OpenAI 兼容 API 客户端
+openai>=1.0.0
+
+# MCP (Model Context Protocol) 支持
+# 官方 MCP SDK
+mcp>=1.0.0
+
+# HTTP 请求（用于网络搜索等）
+requests>=2.31.0
